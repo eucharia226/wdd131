@@ -105,14 +105,10 @@ footer {
     color: #666;
 }
 
-/* Mobile screens
- @media screen and (max-width: 480px) {
-    body {
-        padding: 10px;
+ 
+ @media (max-width: 550px) {
+    .rating {
+        display: block;
+        margin: 5px;
     }
-
-    form,
-    main {
-        padding: 20px;
-    }
-}  */
+}
