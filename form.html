@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Form</title>
+    <script src="/scripts/form.js" defer></script>
+    <link rel="stylesheet" href="/styles/form.css">
+</head>
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+    <form method="get" action="review.html" class="form">
+        <label for="product-id">Product name</label>
+        <select name="product" id="product-id" required>
+    <option value="" disabled selected>Select a Product</option>
+    </select>
+    <fieldset>
+        <legend>Overall Rating</legend>
+        <label class="rating">⭐⭐⭐⭐⭐
+    <input type="radio" id="fivestar" name="stars" value="5" required>
+</label> 
+           <label class="rating">⭐⭐⭐⭐<input type="radio" id="fourstar" name="stars" value="4" required></label>
+            <label class="rating">⭐⭐⭐<input type="radio" id="threestar" name="stars" value="3" required></label>
+            <label class="rating">⭐⭐<input type="radio" id="twostar" name="stars" value="2" required></label>
+            <label class="rating">⭐<input type="radio" id="onestar" name="stars" value="1" required></label>
+    </fieldset>
+
+        <label>Date of Installation <input type="date" id="date-time" name="completeData" required></label>
+        <fieldset>
+    <legend>Useful Features Found</legend>
+
+    <label class="check">
+        <input type="checkbox" name="use-features" id="durability" value="durability">
+        Durability
+    </label>
+
+    <label class="check">
+        <input type="checkbox" name="use-features" id="ease-of-use" value="ease-of-use">
+        Ease of Use
+    </label>
+
+    <label class="check">
+        <input type="checkbox" name="use-features" id="performance" value="performance">
+        Performance
+    </label>
+
+    <label class="check">
+        <input type="checkbox" name="use-features" id="design" value="design">
+        Design
+    </label>
+</fieldset>
+    
+        <label>Written Review <textarea name="Review" id="talk"></textarea> </label>
+
+        <label>Your Name <input type="text" id="username" name="name"></label>
+
+        <input type="submit" value="Post Review">
+    </form>
+
+<footer>
+    <p>&copy; <span id="current-year"></span> | Ezele Emmanuel | Port Harcourt Rivers </p>
+        <p id="lastModified"></p>
+</footer>
+</body>
+</html>
