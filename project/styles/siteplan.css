@@ -14,9 +14,16 @@
     border: 1px solid black;
     
 } */
+ h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+}
 
 main {
-    background-color: #f1f3f5;
+    background-color: #F8F1E7;
+}
+body {
+    font-family: Arial, sans-serif;
+    font-size: medium;
 }
 header {
     background-color: #C49A3A;
