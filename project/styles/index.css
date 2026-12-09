@@ -13,6 +13,9 @@ body {
     background-color: #F8F1E7;
     color: #2D211B;
 }
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
 
 img {
     display: block;
@@ -197,13 +200,26 @@ footer a {
 
 @media screen and (max-width: 700px) {
 
+    .logo{
+        /* font-size: 11px; */
+        margin-left: 30px;
+    }
+
+    .logo h1 {
+        font-size: 21px;
+    }
     header {
         flex-direction: column;
         gap: 15px;
     }
 
-    nav {
-        gap: 20px;
+     nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 13px;
     }
 
     .hero {
@@ -235,12 +251,19 @@ footer a {
         grid-template-columns: 1fr;
     }
 }
-nav a.active:hover {
-    background-color: #C49A3A;
-    color: white;
-    padding: 10px ;
+nav a {
+    padding: 8px 8px;
+    border: 2px solid transparent;
     border-radius: 25px;
-    display: flex;
-    gap: 30px;
 }
 
+nav a:hover {
+    background-color: #C49A3A;
+    color: white;
+}
+
+nav a.active {
+    background-color: #3B2A20;
+    color: white;
+
+}

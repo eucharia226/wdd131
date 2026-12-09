@@ -56,9 +56,16 @@ nav a {
     border-radius: 25px;
 }
 
-nav a.active:hover {
+nav a:hover {
     background-color: #C49A3A;
     color: white;
+    border-color: #C49A3A;
+}
+
+nav a.active {
+    background-color: #3B2A20;
+    color: white;
+
 }
 
 
@@ -101,8 +108,8 @@ nav a.active:hover {
     font-size: 15px;
 }
 
-.category-buttons button.active:hover {
-    background-color: #2D211B;
+.category-btn:hover {
+     background-color: #C49A3A;
     color: white;
 }
 
@@ -182,6 +189,24 @@ footer p {
     font-size: 14px;
 }
 
+.category-btn.active {
+    background-color: #3B2A20;
+    color: white;
+}
+
+.hide {
+    display: none;
+}
+
+.product-details {
+    display: none;
+}
+
+.product-card.show-details .product-details {
+    display: block;
+}
+
+
 
 /* TABLET */
 
@@ -198,17 +223,24 @@ footer p {
 
 @media screen and (max-width: 600px) {
 
+      .logo{
+        font-size: 21px;
+        margin-left: 30px;
+        padding-bottom: 20px;
+    }
+
     header {
         flex-direction: column;
         gap: 15px;
     }
 
-    nav {
+     nav {
         gap: 5px;
     }
 
     nav a {
-        padding: 8px 12px;
+        padding: 8px 10px;
+        font-size: 13px;
     }
 
     .collection-intro h2 {

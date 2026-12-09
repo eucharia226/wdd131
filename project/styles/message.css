@@ -1,0 +1,61 @@
+/* Message Received Page */
+
+.message-received {
+    min-height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #FFF9F1;
+}
+
+.message-content {
+    max-width: 600px;
+    padding: 50px 35px;
+    background-color: #F8E9D8;
+    border-radius: 15px;
+}
+
+.message-content h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #3B2A20;
+    margin-bottom: 20px;
+}
+
+.message-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #2D211B;
+}
+
+.home-button {
+    display: inline-block;
+    background-color: #3B2A20;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.home-button:hover {
+    background-color: #C49A3A;
+}
+
+@media screen and (max-width: 500px) {
+    .message-content {
+        padding: 35px 20px;
+    }
+
+    .message-content h2 {
+        font-size: 30px;
+    }
+
+    .message-content p {
+        font-size: 15px;
+    }
+}
